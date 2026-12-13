@@ -12,7 +12,7 @@ window.portfolioProjects = [
     "challenge": "Customers already owned reusable cups, but remembering them and seeing the immediate reward remained barriers. The team explored a loyalty experience that fits the existing coffee routine.",
     "contributions": [
       "Helped frame the behavioural problem and developed the Jodie persona from interview patterns.",
-      "Led interactive Figma work across Frank & Honest, My Centra and SuperValu.",
+      "Led user research and built the interactive Figma prototype of the rewards journey across Frank & Honest, My Centra and SuperValu.",
       "Contributed to the coded MVP and the team’s presentation to Musgrave stakeholders."
     ],
     "metrics": [
@@ -98,19 +98,19 @@ window.portfolioProjects = [
     "title": "Helping students see what needs attention",
     "summary": "A calmer dashboard for the messages, deadlines and resources students need.",
     "role": "End-to-end UX research & product design",
-    "period": "2025 · UCC interaction design project",
+    "period": "November 2025 · UCC interaction design project",
     "status": "Tested Figma prototype",
     "url": "usch.html",
     "challenge": "Academic communication was spread across disconnected platforms. I explored a shared hierarchy that helps students recognise their next important action.",
     "contributions": [
-      "Conducted eight interviews and built empathy maps around communication habits.",
+      "Interviewed UCC students about their difficulties with Canvas and built empathy maps around communication habits.",
       "Designed priority actions, an inbox, calendar and Focus Mode in Figma.",
       "Evaluated the prototype with 45 students across two moderated rounds."
     ],
     "metrics": [
       [
-        "8",
-        "Research interviews"
+        "80%",
+        "Task success"
       ],
       [
         "45",
@@ -121,7 +121,7 @@ window.portfolioProjects = [
         "Ease-of-use score"
       ]
     ],
-    "note": "The resume also records 80% task success. These are prototype evaluation results, not live integration or overload-reduction metrics.",
+    "note": "Prototype evaluation results across 45 students, not live integration or overload-reduction metrics.",
     "screens": [
       [
         "images/USCH_Dashboard.png",
@@ -149,9 +149,9 @@ window.portfolioProjects = [
     "url": "#job-pepsales",
     "challenge": "Campaigns needed a landing experience that made the product proposition and next action clearer. I worked across the destination page and acquisition journeys.",
     "contributions": [
-      "Redesigned landing-page UX and copy, including structure and CTA hierarchy.",
+      "Redesigned the landing page and rewrote its copy in one sprint, including structure and CTA hierarchy.",
       "Rebuilt the email programme through segmentation and send-time testing.",
-      "Coordinated paid, organic and email campaigns, and mentored five marketing interns."
+      "Increased marketing-qualified leads by 25% through paid, organic and email campaigns."
     ],
     "metrics": [
       [
@@ -164,10 +164,10 @@ window.portfolioProjects = [
       ],
       [
         "+25%",
-        "MQLs month on month"
+        "Marketing-qualified leads"
       ]
     ],
-    "note": "Reported campaign-period results from my resume. Conversion increased from 0.2% to 5%; campaign and redesign effects were not isolated.",
+    "note": "Lead capture rose from 0.2% to 5% after the redesign; campaign and redesign effects were not isolated. Organic traffic also grew 15% through SEO.",
     "screens": []
   },
   {
@@ -177,14 +177,14 @@ window.portfolioProjects = [
     "title": "Launching Kommunicate on Product Hunt",
     "summary": "Product positioning, launch execution and sales enablement for AI customer support.",
     "role": "Associate Product Marketing Manager",
-    "period": "August 2023–February 2025",
+    "period": "November 2022–February 2025",
     "status": "Commercial marketing work",
     "url": "#job-kommunicate",
     "challenge": "Make an AI customer-support platform easier to understand, discover and sell. I connected product positioning with launches, campaign execution and sales conversations.",
     "contributions": [
-      "Led two Product Hunt launches achieving #3 and #5 global rankings.",
+      "Led two Product Hunt launches, ranked third and fifth for Product of the Day.",
       "Developed collateral, battlecards and competitive positioning for Sales.",
-      "Used campaign analysis and customer feedback to refine messaging and retention programmes."
+      "Created knowledge-base content, integration documentation and webinars explaining AI chatbot features."
     ],
     "metrics": [
       [
@@ -192,15 +192,15 @@ window.portfolioProjects = [
         "Product Hunt rankings"
       ],
       [
-        "+20%",
-        "New user acquisition"
+        "+15%",
+        "Lead conversion"
       ],
       [
         "+10%",
         "Sales close rates"
       ]
     ],
-    "note": "Results are reported in my resume. Launch-related sign-up growth and overall acquisition growth are not added together.",
+    "note": "Supported go-to-market campaigns for European and global markets.",
     "screens": []
   }
 ];
