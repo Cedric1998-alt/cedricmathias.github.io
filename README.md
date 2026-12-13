@@ -1,6 +1,6 @@
 # Cedric Mathias — Portfolio
 
-Personal portfolio for Cedric Mathias — Growth Marketer who designs, Designer who ships. Static site, deployed with GitHub Pages.
+Personal portfolio for Cedric Mathias — B2B SaaS product marketer with UX research, Figma prototyping and front-end skills. Static site, deployed with GitHub Pages.
 
 **Live site:** https://cedricmathias1.github.io
 
@@ -27,19 +27,18 @@ HTML5, CSS3 (custom properties, no framework), vanilla JavaScript. Fonts via Goo
 
 ## Case studies
 
-- **Frank & Honest Reusable Cup Initiative** — UCC MSc capstone with Musgrave Group; Figma prototyping and behavioural design across three connected loyalty PWAs. [Live prototypes →](https://frank-and-honest-app.vercel.app)
-- - **Drip Circular App** — 12-week design-thinking sprint for a fast-fashion retailer's circular-economy service.
-  - - **Unified Student Communication Hub** — 0→1 UX research project validated with UCC students in moderated usability testing.
-   
-    - ## Running locally
-   
-    - No build step — clone the repo and open `index.html`, or serve the folder with any static server:
-   
-    - ```
-      npx serve .
-      ```
+- **Frank & Honest Reusable-Cup Loyalty Programme** (Feb–Jul 2026) — UCC MSc capstone with Musgrave; led user research and built an interactive Figma prototype of the rewards journey across the Frank & Honest, My Centra and SuperValu apps. [Live prototypes →](https://frank-and-honest-app.vercel.app)
+- **Drip Circular App** (Sep–Dec 2025) — 12-week team project on circular fashion retail; led user research and personas, co-led the Figma prototype.
+- **Unified Student Communication Hub** (Nov 2025) — Figma dashboard tested with 45 UCC students: 80% task success, 90% ease-of-use score.
 
-      ---
+## Running locally
 
-      📍 Dublin, Ireland · [Portfolio](https://cedricmathias1.github.io) · [LinkedIn](https://linkedin.com/in/cedric-mathias)
-      
+No build step — clone the repo and open `index.html`, or serve the folder with any static server:
+
+```
+npx serve .
+```
+
+---
+
+📍 Cork, Ireland · [Portfolio](https://cedricmathias1.github.io) · [LinkedIn](https://linkedin.com/in/cedric-mathias) · cedricmathias1@gmail.com
